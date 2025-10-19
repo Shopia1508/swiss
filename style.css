@@ -1,0 +1,476 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+:root {
+    --orange: #ffffff;
+}
+
+* {
+    font-family: 'Poppins', sans-serif;
+    margin: 0; 
+    padding: 0;
+    box-sizing: border-box;
+    text-transform: capitalize;
+    outline: none; 
+    border: none;
+    text-decoration: none;
+    transition: all .2s linear;
+}
+
+*::selection {
+    background: var(--orange);
+    color: #05243e;
+}
+
+html {
+    font-size: 62.5%;
+    overflow-x: hidden;
+    scroll-padding-top: 6rem;
+    scroll-behavior: smooth;
+}
+
+section{
+    padding:2rem 9%;
+}
+
+.heading{
+    text-align: center;
+    padding: 2.5rem 0;
+}
+
+.heading span{
+    font-size: 7.5rem;
+    background: rgba(65, 140, 210, 0.916);
+    color:rgb(9, 42, 103);
+    border-radius: 6rem ;
+    padding:.2rem 1rem;
+}
+
+
+header {
+    position: fixed;
+    top: 0; 
+    left: 0; 
+    right: 0;
+    background: transparent;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    padding: 2rem 9%;
+}
+
+header .logo {
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: #ffffff;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+}
+
+header .logo span {
+    color: var(--orange);
+}
+
+.navbar a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    padding: 5px 7px;
+    transition: background 0.3s;
+    font-weight: bold;
+    text-shadow: 2px 2px 5px rgb(0, 0, 0);
+}
+
+.navbar a.active, .navbar a:hover {
+    background: orange;
+    border-radius: 5px;
+}
+
+
+#menu-bar {
+    color: #f5f5f5;
+    border: .1rem solid #3c3434;
+    border-radius: .5rem;
+    font-size: 3rem;
+    padding: .5rem 1.2rem;
+    cursor: pointer;
+    display: none;
+}
+
+.home{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-flow: column;
+    position: relative;
+    z-index: 0;
+}
+
+.home .content{
+    text-align: center;
+}
+
+.home .content h3{
+    font-size: 6rem;
+    color: #ffffff;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 5px rgb(0, 0, 0); 
+    font-weight: bold;
+}
+
+.home p {
+    font-size: 1.5em; 
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5); 
+    background-color: orange; 
+    display: inline-block; 
+    padding: 1px; 
+    border-radius: 2px; 
+    font-weight: lighter;
+    color: #05243e;
+}
+
+
+.home .video-container video{
+    position: absolute;
+    top: 0; left: 0;
+    z-index: -1;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.home .controls{
+    padding: 1rem;
+    border-radius: 5rem;
+    background: rgba(0, 0, 0, 0.7);
+    position: relative;
+    top: 10rem;
+}
+
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #d1f4ff;
+    color: #333;
+  
+  }
+  .main-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+  }
+  
+  .main-content img {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 10px;
+    margin-right: 20px;
+  }
+  
+  .text-section {
+    max-width: 500px;
+    line-height: 1.6;
+    background-color: #ffe3e3;
+    padding: 1.5rem;
+    border-radius: 10px;
+  }
+  
+
+.place {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px; 
+    justify-content: space-around;
+    padding: 20px;
+  }
+  
+  .box {
+    background-color: #d4e4f1fe;
+    border: 1px solid #3b69ae;
+    border-radius: 8px;
+    width: 400px; 
+    box-shadow: 0px 4px 8px rgb(77, 100, 167);
+    overflow: hidden;
+    text-align: center;
+  }
+  
+  .box img {
+    width: 100%;
+    height: auto;
+  }
+  
+  .content {
+    padding: 15px;
+  }
+
+  
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #333;
+    font-size: large;
+  
+  }
+  .main-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+  }
+  
+  .main-content img {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 10px;
+    margin-right: 20px;
+  }
+  
+  .text-section {
+    max-width: 600px;
+    line-height: 1.9;
+    background-color: #889eb9;
+    padding: 1.5rem;
+    border-radius: 10px;
+  }
+  
+  
+  .btn:hover {
+    background-color: #ff8c00;
+  }
+  
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px; 
+    justify-content: space-around; 
+    padding: 20px;
+  }
+  
+  
+  .card {
+    background-color: #ebf6ff;
+    border: 1px solid #345478;
+    border-radius: 8px;
+    box-shadow: 0px 4px 8px rgba(174, 221, 250, 0.842);
+    width: 300px; /* Lebar card */
+    text-align: center;
+    overflow: hidden;
+  }
+  
+  
+  .card img {
+    width: 100%;
+    height: auto;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  
+  .card-content {
+    padding: 15px;
+  }
+  
+  
+  .btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #ffa500;
+    color: #8aaec3;
+    text-decoration: none;
+    border-radius: 4px;
+  }
+  
+  .btn:hover {
+    background-color: #ff8c00;
+  }
+
+  .gallery .box-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+  }
+  
+  .gallery .box-container .box {
+    overflow: hidden;
+    box-shadow: 0 rgba(0, 0, 0, 0.1);
+    border: 1rem solid #b1bbec;
+    border-radius: rem;
+    flex: 1 1 30rem;
+    height: 25rem;
+    position: relative;
+  }
+  
+  .gallery .box-container .box .img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+  }
+  
+  .gallery .box-container .box .content {
+    position: absolute;
+    top: -100%;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    text-align: center;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 2rem;
+    padding-top: 5rem;
+    transition: top 0.3s ease; 
+  }
+  
+  .gallery .box-container .box:hover .content {
+    top: 0;
+  }
+  
+  .gallery .box-container .box .content h3 {
+    font-size: 2.5rem;
+    color: var(--orange); 
+  }
+  
+  .gallery .box-container .box .content p {
+    font-size: 1.5rem;
+    color: #eee;
+    padding: 0.8rem 0;
+  }
+  
+
+footer{
+    background-color: #111;
+}
+.footerContainer{
+    width: 100%;
+    padding: 70px 30px 20px ;
+}
+.socialIcons{
+    display: flex;
+    justify-content: center;
+}
+.socialIcons a{
+    text-decoration: none;
+    padding:  10px;
+    background-color: white;
+    margin: 10px;
+    border-radius: 50%;
+}
+.socialIcons a i{
+    font-size: 2em;
+    color: black;
+    opacity: 0,9;
+}
+
+.socialIcons a:hover{
+    background-color: #111;
+    transition: 0.5s;
+}
+.socialIcons a:hover i{
+    color: rgb(71, 13, 13);
+    transition: 0.5s;
+}
+.footerNav{
+    margin: 30px 0;
+}
+.footerNav ul{
+    display: flex;
+    justify-content: center;
+    list-style-type: none;
+}
+.footerNav ul li a{
+    color:white;
+    margin: 20px;
+    text-decoration: none;
+    font-size: 1.3em;
+    opacity: 0.7;
+    transition: 0.5s;
+
+}
+.footerNav ul li a:hover{
+    opacity: 1;
+}
+.footerBottom{
+    background-color: #000;
+    padding: 20px;
+    text-align: center;
+}
+.footerBottom p{
+    color: white;
+}
+.designer{
+    opacity: 0.7;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 400;
+    margin: 0px 5px;
+}
+@media (max-width: 700px){
+    .footerNav ul{
+        flex-direction: column;
+    } 
+    .footerNav ul li{
+        width:100%;
+        text-align: center;
+        margin: 10px;
+    }
+    .socialIcons a{
+        padding: 8px;
+        margin: 4px;
+    }
+}
+
+  
+
+@media (max-width: 1200px) {
+
+    html {
+        font-size: 55%;
+    }
+}
+
+@media (max-width: 991px) {
+    header {
+        padding: 2rem;
+    }
+}
+
+    section {
+        padding: 2rem;
+}
+
+@media (max-width: 768px) {
+    #menu-bar {
+        display: initial;
+    }
+    
+    header .navbar {
+        position: absolute;
+        top: 100%;  right: 0;  left: 0;
+        background: #333;
+        border-top: .1rem solid rgba(255, 255, 255, .2);
+        padding: 1rem 2rem;
+        clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+    }
+
+    header .navbar.active {
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    }
+
+    header .navbar a{
+        display: block;
+        border-radius: .5rem;
+        padding:1.5rem;
+        margin:1.5rem;
+        background: #222;
+    }
+}
+
+@media (max-width: 450px) {
+    html {
+        font-size: 50%;
+    }
+}
+
+.heading span{
+    font-size: 2.5rem;
+}
